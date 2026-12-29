@@ -2,6 +2,7 @@
 name = "reference-interval"
 version = "0.1.5"
 edition = "2024"
+rust-version = "1.99"
 authors = ["Joel Parker Henderson <joel@joelparkerhenderson.com>"]
 description = "reference-interval: Rust crate of reference interval helpers a.k.a. reference range helpers."
 readme = "README.md"
